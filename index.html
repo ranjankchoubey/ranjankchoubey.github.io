@@ -108,12 +108,13 @@
 					<span class="timeline-date">May 2025 – Present</span>
 					<div class="timeline-client">Client: Walmart International (since Jul 2025)</div>
 					<ul class="timeline-bullets">
-						<li><strong>Enterprise planning feed:</strong> built the Sales module &mdash; Spark-Scala pipelines that build sales and margin data, aggregate it over rolling N-week windows into Hudi, and generate 6 planning-feed types across 3 retail banners; validated with SAP and BW teams. Runs daily in ~25&ndash;30 minutes.</li>
-						<li><strong>Order-fulfilment analytics:</strong> built and deployed end to end the substitution analytics layer over Kafka order events &mdash; nil/short picks, substitution outcomes and fill rate &mdash; served as BigQuery views.</li>
-						<li><strong>Recommendation data:</strong> built the PySpark view joining e-commerce transactions with the product catalogue for the repeat-purchase recommendations feature (live).</li>
-						<li><strong>Markdown analytics (current):</strong> leading discovery for a 7-store pilot &mdash; source profiling, 18 KPI definitions and 3 validated BigQuery views.</li>
-						<li><strong>Ingestion:</strong> brought 100+ SAP and Kafka source tables into the GCS datalake (Airflow, CI/CD).</li>
-						<li>Appreciated by the Walmart manager for the Enterprise Planning and substitution deliveries.</li>
+						<li><strong>Enterprise planning feed:</strong> independently delivered the Sales module &mdash; designed Spark-Scala pipelines processing sales and margin data over rolling N-week windows into Apache Hudi on GCS, generating daily SAP BW planning feeds across 6 schemas and 3 retail banners (Makro, Builders, Game); automated SFTP delivery via Airflow DAGs in ~25&ndash;30 min daily runtime.</li>
+						<li><strong>Order-fulfilment analytics:</strong> engineered the substitution analytics layer end to end over Kafka order events using Spark-Scala and BigQuery; powers nil-pick, short-pick, substitution acceptance, and fill-rate reporting via a 116-column analytical view with automated delivery fee-waiver eligibility logic.</li>
+						<li><strong>Recommendation data:</strong> built the PySpark analytical view joining e-commerce transactions with the product catalogue for the repeat-purchase recommendation feature (live).</li>
+						<li><strong>Markdown reporting (current, discovery phase):</strong> responsible for implementation and delivery of the markdown reporting pipeline for a 7-site pilot &mdash; profiling SAP ECC source data via ICDS, defining 18 retail KPIs, and designing validated BigQuery analytical views for markdown velocity, approval workflows, and waste reduction.</li>
+						<li><strong>Data lake ingestion:</strong> brought 100+ SAP (ECC, EWM, CAR) and Kafka source tables into the GCS Data Lake using Spark and Airflow with CI/CD; built a reusable ingestion utility adopted by team members for faster table onboarding.</li>
+						<li><strong>Production recovery:</strong> diagnosed and resolved a data corruption incident during DS-to-SLT switchover &mdash; isolated affected files with type mismatches in the raw zone backup, restored clean data, and re-ran pipelines to prevent downstream disruption.</li>
+						<li><strong>Client recognition &amp; leadership:</strong> commended by Walmart engineering management for Enterprise Planning and Order Substitution deliveries; actively mentors and onboards new vendor engineers joining the data team.</li>
 					</ul>
 				</div>
 
@@ -259,6 +260,7 @@
 					<div class="skill-tags">
 						<span class="skill-tag">Apache Airflow</span>
 						<span class="skill-tag">Apache Spark</span>
+						<span class="skill-tag">Apache Hudi</span>
 						<span class="skill-tag">Kafka</span>
 						<span class="skill-tag">ETL/ELT</span>
 						<span class="skill-tag">BigQuery</span>
@@ -389,11 +391,13 @@
 					<div class="work-card-body">
 						<span class="work-card-company">Deloitte / Walmart</span>
 						<h3>Retail Data Products on GCP</h3>
-						<p>Spark-Scala and PySpark data products for Walmart International &mdash; sales and margin over rolling windows for daily enterprise planning, order-substitution analytics, and the data behind repeat-purchase recommendations.</p>
+						<p>Spark-Scala and PySpark data products on GCP for Walmart International &mdash; rolling-window sales and margin feeds into Apache Hudi for daily enterprise planning, 116-column order-substitution analytics, and the repeat-purchase recommendation engine.</p>
 					</div>
 					<div class="work-card-tags">
 						<span class="work-tag">Spark-Scala</span>
+						<span class="work-tag">Apache Hudi</span>
 						<span class="work-tag">BigQuery</span>
+						<span class="work-tag">Airflow</span>
 						<span class="work-tag">Kafka</span>
 						<span class="work-tag">GCP</span>
 					</div>
